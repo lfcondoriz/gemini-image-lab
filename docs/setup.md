@@ -78,7 +78,17 @@ source .venv/bin/activate
 ---
 
 ## 7. Instalar dependencias (tool)
+Nueva version:
+```bash
+uv add git+https://github.com/dnvriend/gemini-nano-banana-tool.git
+``` 
+Eso:
 
+- instala el paquete
+- actualiza pyproject.toml
+- actualiza uv.lock
+
+Version anterior:
 ```bash
 uv pip install git+https://github.com/dnvriend/gemini-nano-banana-tool.git
 ```
